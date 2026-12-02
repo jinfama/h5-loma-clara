@@ -15,7 +15,9 @@
   <link rel="stylesheet" href="css/relatos.css">
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-  <script type="module" src="js/relatos/main.js"></script>
+  
+  <style>.publico-espera main { visibility: hidden; }</style>
+  <script>document.documentElement.classList.add("publico-espera");</script>
 </head>
 <body class="p6 rl">
   <nav class="p6-nav" id="rl-nav" aria-label="Atlas">
@@ -66,5 +68,6 @@
   </main>
 
   <div class="rl-tip" id="rl-tip" role="status" hidden></div>
+  <script type="module">import{paginaVisible,ocultarPagina}from"./js/comun/publico.js";if(paginaVisible("relatos"))import("./js/relatos/main.js");else{ocultarPagina(document.querySelector("main"));document.title="Herramienta oculta · Atlas Histórico de Andalucía"}document.documentElement.classList.remove("publico-espera");</script>
 </body>
 </html>

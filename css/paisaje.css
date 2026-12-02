@@ -168,6 +168,28 @@
 .pz-sin { color: var(--v4-tinta-3); font-size: 12px; }
 
 
+.pz-usos { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; border-top: 2px solid var(--v4-tinta); }
+.pz-usos[hidden] { display: none; }
+.pz-usos__t { margin: 0; font: 800 13px/1.2 var(--v4-sans); color: var(--v4-tinta); }
+.pz-usos__s, .pz-usos__nota { margin: 0; font-size: 12px; line-height: 1.4; color: var(--v4-tinta-2); }
+.pz-usos__nota { color: var(--v4-tinta-3); }
+.pz-usos__lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; max-height: min(320px, 46vh); overflow-y: auto; border: 1px solid var(--v4-tinta); }
+.pz-uso { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 30px; padding: 4px 8px; border: 0; border-bottom: 1px solid var(--v4-linea); border-radius: 0; background: var(--v4-papel); color: var(--v4-tinta); font: 500 12.5px/1.25 var(--v4-sans); text-align: left; cursor: pointer; }
+.pz-usos__lista li:last-child .pz-uso { border-bottom: 0; }
+.pz-uso i { flex: none; width: 16px; height: 16px; border: 1px solid rgba(16, 16, 16, .35); }
+.pz-uso:hover { box-shadow: inset 3px 0 0 var(--pz-acento); }
+.pz-uso[aria-pressed="true"] { background: var(--v4-tinta); color: var(--v4-papel); font-weight: 700; }
+.pz-uso[aria-pressed="true"] i { border-color: #fff; }
+.pz-uso:focus-visible { outline: 2px solid var(--pz-acento); outline-offset: -2px; }
+.pz-uso__agrupa { display: block; font-weight: 400; font-size: 11px; color: var(--v4-tinta-3); }
+.pz-uso[aria-pressed="true"] .pz-uso__agrupa { color: var(--v4-papel); }
+.pz-usos__cita { margin: 2px 0 0; font-size: 11px; line-height: 1.38; color: var(--v4-tinta-3); overflow-wrap: anywhere; }
+.pz-usos__cita b { color: var(--v4-tinta-2); }
+.pz-con-clase .pz-capa-base { filter: grayscale(1) opacity(.3); }   
+.pz-es-usos .pz-capa-clase .leaflet-tile { background: transparent; }
+.pz-volver-usos { display: none; }   
+
+
 .pz4 select, .pz4 input, .pz4 button, .pz4 textarea, .pz4 fieldset, .pz4 details, .pz4 summary,
 .pz4 .leaflet-bar, .pz4 .leaflet-bar a, .pz4 .leaflet-control-layers, .pz4 .leaflet-popup-content-wrapper, .pz4 .leaflet-tooltip { border-radius: 0 !important; }
 
@@ -191,7 +213,10 @@
   .pz-main { order: 1; }
   .pz-marco { flex: none; height: 62svh; min-height: 340px; }
   .pz-creditos { grid-template-columns: 1fr; }
-  .pz-campo input, .pz-campo select, .pz-boton, .pz-leyenda summary { min-height: 44px; }
+  .pz-campo input, .pz-campo select, .pz-boton, .pz-leyenda summary, .pz-uso { min-height: 44px; }
+  .pz-usos__lista { max-height: 52svh; }
+  .pz-volver-usos:not([hidden]) { display: flex; align-items: center; justify-content: center; flex: none; min-height: 44px; margin: 0; padding: 0 14px; border: 0; border-top: 2px solid var(--v4-tinta); border-radius: 0; background: var(--v4-tinta); color: var(--v4-papel); font: 700 13px var(--v4-sans); cursor: pointer; }
+  .pz-volver-usos:focus-visible { outline: 3px solid var(--pz-acento); outline-offset: -3px; }
   .pz-aviso { width: calc(50% - 14px); padding: 6px 7px; font-size: 11.5px; }
   .pz-aviso--a { left: 6px; }
   .pz-aviso--b { right: 6px; }

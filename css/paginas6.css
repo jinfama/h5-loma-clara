@@ -176,3 +176,8 @@ html, body { overflow-x: clip; }
   .p6-foto img, .p6-foto::before { width: min(240px, 70vw); height: auto; aspect-ratio: 4 / 5; }
   .p6-cab::after { width: 60%; opacity: .14; }
 }
+
+
+.publico-oculta { max-width: 640px; margin: 64px auto; padding: 0 20px; font: 500 16px/1.5 var(--p6-sans, 'Instrument Sans', system-ui, sans-serif); }
+.publico-oculta p { margin: 0 0 14px; }
+.publico-oculta a { font-weight: 700; }

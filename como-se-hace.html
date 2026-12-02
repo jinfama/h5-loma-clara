@@ -74,7 +74,7 @@
               <p class="ch-pre">Paso 1</p>
               <h2 id="h-fuentes">De dónde salen los datos</h2>
               <p><b class="ch-k ch-k--fuente">Lo extraído.</b> Buena parte del Atlas sale de documentos históricos: el
-                vecindario de 1591, el Catastro de Ensenada, el Censo de Floridablanca, la Reseña de 1888, el Nomenclátor de 1900.
+                Catastro de Ensenada, el Censo de Floridablanca, la Reseña de 1888, el Nomenclátor de 1900.
                 De ellos, o de sus ediciones y transcripciones, las cifras pasan a una tabla.</p>
             </div>
           </article>
@@ -121,7 +121,7 @@
           </article>
           <article class="ch-paso" data-sub="3">
             <div class="ch-tarjeta">
-              <p><b>La prueba de la suma.</b> Como la fuente trae también el total, se puede comprobar:
+              <p data-calc><b>La prueba de la suma.</b> Como la fuente trae también el total, se puede comprobar:
                 <span data-n="m87v">…</span> + <span data-n="m87m">…</span> = <span data-n="m87t">…</span>. Cuadra.</p>
             </div>
           </article>
@@ -131,7 +131,7 @@
                 <span data-n="n87ok">…</span>. En <span data-n="n87mal">…</span> no: en Torrox, <span data-n="txV">…</span> +
                 <span data-n="txM">…</span> son <span data-n="txS">…</span>, y el total impreso dice <span data-n="txT">…</span>.
                 No se corrige: se conserva el total impreso y queda el aviso.</p>
-              <p class="ch-nota"><b>Qué prueba y qué no.</b> Estas cifras vienen de una transcripción antigua que no se ha revisado
+              <p class="ch-nota" data-calc><b>Qué prueba y qué no.</b> Estas cifras vienen de una transcripción antigua que no se ha revisado
                 contra el original. Que la suma cuadre dice que son coherentes entre sí; no garantiza que sean las de la página ni
                 que una persona las haya cotejado. Lo leído a máquina, con reconocimiento de texto o un asistente de IA, tampoco se
                 presenta como cotejado.</p>
@@ -144,36 +144,21 @@
             <div class="ch-tarjeta">
               <p class="ch-pre">Paso 3</p>
               <h2 id="h-unidades">Armonizar unidades</h2>
-              <p><b>Un vecino no es una persona.</b> En 1591 no se contaban personas sino vecinos, algo parecido a hogares.
-                Marchena tenía <span data-n="m91v">…</span>. Esa es la cifra de la fuente.</p>
+              <p><b>Un vecino no es una persona.</b> El Catastro de Ensenada, hacia 1752, no contaba personas sino vecinos, algo
+                parecido a hogares. Marchena tenía <span data-n="m52v">…</span>. Esa es la cifra de la fuente.</p>
             </div>
           </article>
           <article class="ch-paso" data-sub="2">
             <div class="ch-tarjeta">
-              <p><b>Para hablar de habitantes hay que multiplicar.</b> El Atlas usa 4 habitantes por vecino:
-                <span data-n="m91v">…</span> × 4 = <span data-n="m91h">…</span>. Esto ya no es un dato: es una estimación.</p>
+              <p><b>Para hablar de habitantes hay que multiplicar.</b> La base publica <span data-n="m52h">…</span> habitantes
+                estimados. Esto ya no es un dato: es una estimación.</p>
+              <p data-calc>Son unos <span data-n="m52k">…</span> habitantes por vecino.</p>
             </div>
           </article>
           <article class="ch-paso" data-sub="3">
             <div class="ch-tarjeta">
-              <p><b>Por eso lleva horquilla.</b> Nadie sabe cuántas personas había exactamente en cada hogar. Con 3,75 por vecino
-                saldrían <span data-n="m91min">…</span>; con 4,5, <span data-n="m91max">…</span>. Lo honesto es leerlo como un
-                intervalo, no como un recuento.</p>
-            </div>
-          </article>
-          <article class="ch-paso" data-sub="4">
-            <div class="ch-tarjeta">
-              <p><b>En 1752 el factor es otro.</b> El Catastro de Ensenada da <span data-n="m52v">…</span> vecinos y la base publica
-                <span data-n="m52h">…</span> habitantes estimados: unos <span data-n="m52k">…</span> habitantes por vecino.</p>
-              <p class="ch-nota"><b>Para 1752 la base no da horquilla.</b> Solo trae esta cifra de habitantes, que sigue siendo
-                una estimación.</p>
-            </div>
-          </article>
-          <article class="ch-paso" data-sub="5">
-            <div class="ch-tarjeta">
-              <p><b>Lo que el factor puede engañar.</b> Entre 1591 y 1752, Marchena pierde <span data-n="dVec">…</span> vecinos
-                y, sin embargo, gana <span data-n="dHab">…</span> habitantes estimados. Esa subida la pone el factor, no la
-                fuente. Por eso el Atlas no une estas dos fechas con una línea.</p>
+              <p class="ch-nota"><b>Para 1752 la base no da horquilla.</b> Nadie sabe cuántas personas había exactamente en cada
+                hogar, pero la base solo trae esta cifra de habitantes. Hay que leerla como una estimación, no como un recuento.</p>
             </div>
           </article>
         </section>
@@ -225,9 +210,8 @@
             <div class="ch-tarjeta">
               <p class="ch-pre">Paso 5</p>
               <h2 id="h-huecos">Rellenar huecos</h2>
-              <p><b>Los censos no son anuales.</b> Marchena tiene <span data-n="nC">…</span> cifras de censo entre 1842 y 2021. Solo
+              <p><b>Los censos no son anuales.</b> Marchena tiene <span data-n="nC">…</span> cifras de censo entre <span data-n="c0">…</span> y 2021. Solo
                 esos puntos vienen de la fuente.</p>
-              <p class="ch-nota">El de 1842 no es un recuento: el INE advierte que se hizo «por el procedimiento de imputaciones».</p>
             </div>
           </article>
           <article class="ch-paso" data-sub="2">
@@ -266,14 +250,6 @@
                 se puede leer sin más como olivos nuevos.</p>
             </div>
           </article>
-          <article class="ch-paso" data-sub="7">
-            <div class="ch-tarjeta">
-              <p><b>Tampoco se interpola la población entre 1591 y 1752.</b> Marchena tiene <span data-n="m91h">…</span> habitantes
-                estimados en 1591 y <span data-n="m52h">…</span> en 1752, pero en esos <span data-n="gap91">…</span> años no hay
-                ninguna cifra, y las dos salen de factores distintos. Una recta inventaría una evolución que nadie midió: se deja
-                el hueco.</p>
-            </div>
-          </article>
         </section>
 
         <section class="ch-cap" id="leer" data-cap="5" aria-labelledby="h-leer">
@@ -289,15 +265,14 @@
           </article>
           <article class="ch-paso" data-sub="2">
             <div class="ch-tarjeta">
-              <p><b>Sin dato no es cero.</b> En 1591, <span data-n="nSin">…</span> de los <span data-n="nMun">…</span> municipios de hoy
-                no tienen cifra. En <span data-n="nGr">…</span> es porque ese censo no cubrió el reino de Granada; los demás
-                se fundaron después, van juntos en una línea con otros o no tienen línea propia. En el reino de Granada vivía gente:
-                lo que falta es el recuento.</p>
+              <p><b>Sin dato no es cero.</b> En 1752, <span data-n="nSin">…</span> de los <span data-n="nMun">…</span> municipios de hoy
+                no tienen cifra. La base dice por qué: «<span data-n="motSin">…</span>». En esos lugares podía vivir gente: lo que falta es el
+                recuento.</p>
             </div>
           </article>
           <article class="ch-paso" data-sub="3">
             <div class="ch-tarjeta">
-              <p><b>Y una suma con huecos no es un total.</b> Sumar lo que hay en 1591 da <span data-n="and91">…</span> habitantes
+              <p><b>Y una suma con huecos no es un total.</b> Sumar lo que hay en 1752 da <span data-n="and52">…</span> habitantes
                 estimados, pero solo con <span data-n="nCon">…</span> de <span data-n="nMun">…</span> municipios. El visor lo rotula
                 como suma parcial para que nadie lo lea como la población de Andalucía.</p>
               <p class="ch-cta"><a href="visor.html?ind=poblacion_hab&amp;nivel=municipio&amp;vista=lineas&amp;sel=41060">Ver Marchena en el visor</a>
