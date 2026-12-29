@@ -1,1 +1,0 @@
-export{mapa}from"../../visor4/mapa.js";
